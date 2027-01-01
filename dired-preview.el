@@ -1,6 +1,6 @@
 ;;; dired-preview.el --- Automatically preview files in Dired -*- lexical-binding: t -*-
 
-;; Copyright (C) 2023-2026  Free Software Foundation, Inc.
+;; Copyright (C) 2023-2027  Free Software Foundation, Inc.
 
 ;; Author: Protesilaos <info@protesilaos.com>
 ;; Maintainer: Protesilaos <info@protesilaos.com>
